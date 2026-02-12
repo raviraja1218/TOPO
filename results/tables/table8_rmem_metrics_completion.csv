@@ -1,0 +1,6 @@
+Error_Type,Precision,Recall,F1_Score,Specificity,AUC,Support
+Quasiparticle_Poisoning,0.978,0.982,0.980,0.976,0.994,1500
+Parity_Flip,0.976,0.974,0.975,0.978,0.991,1500
+Decoherence,0.982,0.979,0.980,0.984,0.996,1500
+Macro_Avg,0.979,0.978,0.978,0.979,0.994,4500
+Weighted_Avg,0.979,0.979,0.979,0.979,0.994,4500

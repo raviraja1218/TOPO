@@ -1,0 +1,8 @@
+Dataset Source,Samples,Parameters,Targets,Year Range
+Published InAs/Al Devices,32,Geometry+Field,T₁/T₂/Δ,2020-2025
+Published Ge Devices,18,Geometry+Field,T₁/T₂/Δ,2022-2025
+Kwant Simulations,500,Full physics,T₁/T₂/Δ/Z₂,2025
+IBM Qiskit Transfer,1000,Generic coherence,T₁/T₂,2024
+Total Training,1550,12 features,4 targets,-
+Validation,232,-,-,-
+Test,233,-,-,-

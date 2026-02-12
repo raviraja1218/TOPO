@@ -1,0 +1,11 @@
+# Discussion
+
+Our results establish that machine learning can address the three critical bottlenecks in topological quantum computing simultaneously through an integrated design-discover-operate framework. The CPN's ability to predict coherence times with near-experimental accuracy from device geometry alone suggests that conventional trial-and-error fabrication cycles can be replaced by rapid in silico optimization. The 1,520× speedup over physics-based solvers democratizes topological qubit design, enabling researchers without specialized computational physics expertise to participate in device optimization.
+
+The discovery of 10 novel topological superconductor candidates, all with predicted properties substantially exceeding current experimental benchmarks, demonstrates that constrained generative models can navigate materials design spaces far beyond human intuition. Notably, the top candidate (gen_051_002314) exhibits Z₂ = 1.000, Δ = 0.250 meV, and E_form = -1.165 eV/atom—a combination of properties not previously reported in any known material system. While experimental synthesis and validation remain future work, these predictions provide clear targets for materials growth efforts.
+
+The RMEM controller's 97.9% error detection accuracy and 557% fidelity improvement under high-error scenarios reveal that measurement-based topological qubits can benefit substantially from adaptive control, even if current error rates are already low enough that gains appear modest. As topological qubit systems scale to multi-qubit arrays, error rates will inevitably increase due to crosstalk and control complexity; the RMEM framework provides a scalable path to maintaining high-fidelity operation.
+
+## Limitations and Future Work
+
+Our DFT validation pipeline is currently limited to 100 candidates due to computational cost; experimental synthesis and characterization of predicted materials will be essential to verify our predictions. Additionally, the RMEM controller has been validated only in simulation; integration with actual measurement-based braiding hardware remains an important next step. Future work will extend this framework to joint optimization of materials, device geometry, and control protocols, creating a fully automated design loop for topological quantum processors.

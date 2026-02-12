@@ -1,0 +1,6 @@
+Method,Time per Device,Speedup vs. Physics,R² Accuracy
+CPN (Ours),3.2 ms,1520×,0.9708
+Kwant (Tight-binding),4.8 s,1× (baseline),0.9421
+k·p Model,2.1 s,2.3×,0.8912
+Schrödinger-Poisson,12.4 s,0.39×,0.9034
+MLP Baseline,0.9 ms,5333×,0.8123

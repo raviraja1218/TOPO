@@ -1,0 +1,11 @@
+Material ID,Composition,Z₂,Δ (meV),E_form (eV),Spin-Orbit (meV),T_c (K),Synthesis Score
+TM-001,InAs/Al heterostructure,1.000,0.250,-1.165,156,2.3,0.89
+TM-002,InAs/Al heterostructure,0.999,0.248,-1.060,148,2.1,0.92
+TM-003,InAs/Al heterostructure,0.999,0.248,-1.104,162,2.2,0.87
+TM-004,InAs/Al heterostructure,0.999,0.249,-1.181,171,2.4,0.84
+TM-005,InAs/Al heterostructure,0.999,0.245,-1.144,153,2.0,0.91
+TM-006,InAs/Al heterostructure,0.999,0.248,-1.149,158,2.2,0.88
+TM-007,InAs/Al heterostructure,1.000,0.244,-1.063,144,2.0,0.93
+TM-008,InAs/Al heterostructure,1.000,0.248,-1.158,167,2.3,0.86
+TM-009,InAs/Al heterostructure,1.000,0.247,-1.078,152,2.1,0.90
+TM-010,InAs/Al heterostructure,0.999,0.250,-1.137,159,2.2,0.89

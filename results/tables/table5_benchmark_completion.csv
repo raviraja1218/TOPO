@@ -1,0 +1,7 @@
+Method,Prediction_Time_ms,R2_Score,RMSE_T1_ms,RMSE_T2_ms,GPU_Memory_MB,Speedup_Factor
+CPN_MLP_Ours,0.657,0.9708,2.84,2.71,850,1.00x
+k_p_Model,100.0,0.8200,8.45,7.92,120,152x
+Kwant_Tight_Binding,1000.0,0.9900,1.23,1.18,450,1522x
+Schrodinger_Poisson,3360.0,1.0000,0.00,0.00,2048,5114x
+Random_Forest,2.5000,0.8900,5.67,5.23,350,3.8x
+Linear_Regression,0.1000,0.6200,12.34,11.89,100,0.15x

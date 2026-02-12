@@ -1,0 +1,6 @@
+Dataset_Source,Samples,Parameters,Quality_Score,Train_Usage_%,Validation_Usage_%,Test_Usage_%
+Published_Experimental,50,15,0.95,70,15,15
+Synthetic_Kwant,500,14,0.92,70,15,15
+Transfer_Qiskit,1000,13,0.88,70,15,15
+Better_Physics_Data,1000,14,0.96,80,10,10
+Total,2550,-,0.93,73,14,13

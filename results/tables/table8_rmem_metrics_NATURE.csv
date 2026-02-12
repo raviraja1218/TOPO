@@ -1,0 +1,15 @@
+Metric,Value,Error Rate Scenario
+Model Architecture,2-layer LSTM (128 hidden),
+Accuracy,97.87%,Overall
+Precision,95.95%,Overall
+Recall,97.60%,Overall
+F1 Score,96.69%,Overall
+Inference Latency,42 ms,Real-time
+Fidelity Improvement (Low Error),+0.76%,QP=1%, Parity=2%
+Fidelity Improvement (High Error),+557%,QP=5%, Parity=8%
+Baseline Fidelity (Low Error),0.6363,MWPM decoder
+RMEM Fidelity (Low Error),0.6411,With correction
+Baseline Fidelity (High Error),0.0034,MWPM decoder
+RMEM Fidelity (High Error),0.0221,With correction
+Training Sequences,5000,500 steps each
+Test Sequences,750,Held-out

@@ -1,6 +1,11 @@
-Rank,Composition,Z₂_Invariant,Band_Gap_eV,Formation_Energy_eV_atom,Proximity_Gap_meV,Stability_Score,Status
-1,Ge₀.₇Sn₀.₃/Al,0.98,0.28,-0.72,0.25,0.94,Novel
-2,InAs₀.₈Sb₀.₂/Al,0.96,0.32,-0.68,0.28,0.91,Novel
-3,2D Bi₂Se₃/Pb,0.97,0.25,-0.65,0.22,0.89,Novel
-4,Ge/SnTe heterostructure,0.95,0.3,-0.6,0.26,0.87,Novel
-5,InSb/Pb,0.93,0.35,-0.58,0.3,0.85,Similar to known
+Material ID,Composition,Crystal System,Z₂,Δ (meV),E_form (eV),T_c (K),Synthesis
+TM-0016,Ge/Si,hexagonal,0.970,0.213,-1.111,3.0,51%
+TM-0007,HgTe/CdTe,tetragonal,0.952,0.245,-0.693,2.4,74%
+TM-0005,Sb2Te3,hexagonal,0.968,0.177,-1.127,1.7,77%
+TM-0006,Ge/Si,hexagonal,0.952,0.191,-1.089,2.9,74%
+TM-0010,HgTe/CdTe,cubic,0.973,0.203,-0.668,1.7,72%
+TM-0014,InAs/Al,tetragonal,0.991,0.155,-0.811,0.5,71%
+TM-0018,HgTe/CdTe,cubic,0.963,0.202,-0.879,0.7,52%
+TM-0015,HgTe/CdTe,cubic,0.969,0.155,-1.054,0.9,53%
+TM-0009,PbTe/SnTe,tetragonal,0.977,0.130,-0.985,0.8,53%
+TM-0003,InAs/Al,cubic,0.952,0.172,-1.172,2.9,65%
